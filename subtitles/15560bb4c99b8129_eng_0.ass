@@ -1,0 +1,411 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 764
+PlayResY: 576
+Timer: 100.0
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,38,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,1.27,1.06,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:47.56,0:00:49.28,Default,,0,0,0,,Working...
+Dialogue: 0,0:00:49.36,0:00:51.12,Default,,0,0,0,,Weapons upload confirmed.
+Dialogue: 0,0:00:51.20,0:00:53.52,Default,,0,0,0,,Begin log-on to fighting systems.
+Dialogue: 0,0:00:53.60,0:00:55.16,Default,,0,0,0,,Correlate fighting programs.
+Dialogue: 0,0:00:55.32,0:00:57.00,Default,,0,0,0,,Please insert disk.
+Dialogue: 0,0:01:00.00,0:01:01.28,Default,,0,0,0,,Working...
+Dialogue: 0,0:01:01.36,0:01:02.60,Default,,0,0,0,,Upload confirmed.
+Dialogue: 0,0:01:03.56,0:01:05.80,Default,,0,0,0,,Computer, are we under attack?\NConfirm!
+Dialogue: 0,0:01:06.56,0:01:09.04,Default,,0,0,0,,Red alert. Code I in effect.
+Dialogue: 0,0:01:10.32,0:01:12.72,Default,,0,0,0,,Code I? Lock down all hatches!
+Dialogue: 0,0:01:12.84,0:01:14.28,Default,,0,0,0,,Alert. Alert.
+Dialogue: 0,0:01:14.36,0:01:16.20,Default,,0,0,0,,- Alert. Alert.\N- Now!
+Dialogue: 0,0:01:18.48,0:01:19.64,Default,,0,0,0,,Oh-oh!
+Dialogue: 0,0:01:19.72,0:01:22.48,Default,,0,0,0,,Nigey, what are you doing\Nin your locker?
+Dialogue: 0,0:01:22.56,0:01:23.80,Default,,0,0,0,,It's lunchtime!
+Dialogue: 0,0:01:23.92,0:01:25.92,Default,,0,0,0,,I don't have time for eating,\NLizzie.
+Dialogue: 0,0:01:26.00,0:01:27.64,Default,,0,0,0,,I've got to run, like, 8,000
+Dialogue: 0,0:01:27.76,0:01:30.36,Default,,0,0,0,,- more tests on my new...\N- Oh, no, you don't!
+Dialogue: 0,0:01:30.52,0:01:33.64,Default,,0,0,0,,You promised me\Nwe'd eat lunch together today.
+Dialogue: 0,0:01:33.72,0:01:35.96,Default,,0,0,0,,Besides, I spent all morning
+Dialogue: 0,0:01:36.04,0:01:39.48,Default,,0,0,0,,making us the perfect\Nromantic lunch.
+Dialogue: 0,0:01:40.08,0:01:41.48,Default,,0,0,0,,Aw, gee, Lizzie--
+Dialogue: 0,0:01:41.56,0:01:43.28,Default,,0,0,0,,So move it, you!
+Dialogue: 0,0:01:45.48,0:01:47.44,Default,,0,0,0,,But, Lizzie, eating is a waste
+Dialogue: 0,0:01:47.52,0:01:48.40,Default,,0,0,0,,of my valuable time.
+Dialogue: 0,0:01:48.48,0:01:50.40,Default,,0,0,0,,There's all sorts\Nof adult tyranny to fight.
+Dialogue: 0,0:01:50.52,0:01:52.44,Default,,0,0,0,,I need to be alert at all times.
+Dialogue: 0,0:01:52.76,0:01:55.72,Default,,0,0,0,,You work through lunch\Nevery day, Nigel.
+Dialogue: 0,0:01:55.80,0:01:58.44,Default,,0,0,0,,But today, I'm gonna\Nmake you sit down
+Dialogue: 0,0:01:58.56,0:02:00.68,Default,,0,0,0,,and enjoy a love-filled,
+Dialogue: 0,0:02:00.76,0:02:02.64,Default,,0,0,0,,work-free lunch with me.
+Dialogue: 0,0:02:02.76,0:02:05.24,Default,,0,0,0,,If it's the last thing I do!!
+Dialogue: 0,0:02:05.32,0:02:06.40,Default,,0,0,0,,Sheesh!
+Dialogue: 0,0:02:06.80,0:02:10.16,Default,,0,0,0,,Ooh, that looks like\Na romantic table!
+Dialogue: 0,0:02:13.64,0:02:17.52,Default,,0,0,0,,Nigey and I are having lunch\Ntogether today.
+Dialogue: 0,0:02:17.64,0:02:19.36,Default,,0,0,0,,Alone!!
+Dialogue: 0,0:02:20.60,0:02:23.60,Default,,0,0,0,,So, what did you make,\NPB and J or tuna fish?
+Dialogue: 0,0:02:23.80,0:02:25.48,Default,,0,0,0,,Even better.
+Dialogue: 0,0:02:25.56,0:02:27.24,Default,,0,0,0,,I made...
+Dialogue: 0,0:02:50.28,0:02:52.64,Default,,0,0,0,,All right, kiddies, hand it over.
+Dialogue: 0,0:02:56.56,0:02:58.24,Default,,0,0,0,,Here... Take it!
+Dialogue: 0,0:02:59.16,0:03:01.08,Default,,0,0,0,,We don't want your money.
+Dialogue: 0,0:03:01.20,0:03:03.60,Default,,0,0,0,,We want... Your lunch!
+Dialogue: 0,0:03:03.68,0:03:04.88,Default,,0,0,0,,For I am...
+Dialogue: 0,0:03:26.40,0:03:28.28,Default,,0,0,0,,Little One, relieve these
+Dialogue: 0,0:03:28.36,0:03:29.88,Default,,0,0,0,,children of their lunches.
+Dialogue: 0,0:03:30.28,0:03:32.20,Default,,0,0,0,,Babe, what's that? Salisbury steak?
+Dialogue: 0,0:03:32.28,0:03:33.44,Default,,0,0,0,,Thank "vous."
+Dialogue: 0,0:03:33.52,0:03:34.80,Default,,0,0,0,,Oh, look at that chocolate milk!
+Dialogue: 0,0:03:34.88,0:03:36.16,Default,,0,0,0,,Yummy-yum-yum yum-yum.
+Dialogue: 0,0:03:37.00,0:03:38.12,Default,,0,0,0,,Oh, sorry, babe.
+Dialogue: 0,0:03:38.24,0:03:39.84,Default,,0,0,0,,Like you need more french fries,\Ntubby.
+Dialogue: 0,0:03:39.92,0:03:41.16,Default,,0,0,0,,Ching-ching-ching.
+Dialogue: 0,0:03:41.36,0:03:42.36,Default,,0,0,0,,Gimme!
+Dialogue: 0,0:03:44.20,0:03:47.40,Default,,0,0,0,,Baldy, babe,\Nhand over the lunch, okay?
+Dialogue: 0,0:03:47.48,0:03:48.24,Default,,0,0,0,,Dig?
+Dialogue: 0,0:03:48.32,0:03:49.56,Default,,0,0,0,,Oh, I'm sorry.
+Dialogue: 0,0:03:49.64,0:03:50.72,Default,,0,0,0,,Right away, sir.
+Dialogue: 0,0:03:51.68,0:03:53.68,Default,,0,0,0,,All right, no one moves, or your
+Dialogue: 0,0:03:53.76,0:03:55.64,Default,,0,0,0,,friend here\Ngets covered in hot sauce.
+Dialogue: 0,0:03:56.48,0:03:57.28,Default,,0,0,0,,Wait!
+Dialogue: 0,0:03:57.36,0:03:59.80,Default,,0,0,0,,Little One cannot handle\Nspicy foods.
+Dialogue: 0,0:03:59.88,0:04:01.16,Default,,0,0,0,,Just look at him.
+Dialogue: 0,0:04:01.24,0:04:03.00,Default,,0,0,0,,It's my indigestion, man.
+Dialogue: 0,0:04:03.08,0:04:04.52,Default,,0,0,0,,- Oh, it is murder.\N- All right, then.
+Dialogue: 0,0:04:04.72,0:04:07.28,Default,,0,0,0,,Give everyone back their lunches\Nand clear out of here
+Dialogue: 0,0:04:07.36,0:04:08.68,Default,,0,0,0,,- before I...\N- Nigey!
+Dialogue: 0,0:04:09.00,0:04:10.08,Default,,0,0,0,,Let him go.
+Dialogue: 0,0:04:10.48,0:04:11.56,Default,,0,0,0,,What?
+Dialogue: 0,0:04:11.80,0:04:16.52,Default,,0,0,0,,I told you, you're not allowed\Nto work during lunch today.
+Dialogue: 0,0:04:16.60,0:04:17.32,Default,,0,0,0,,But...
+Dialogue: 0,0:04:17.72,0:04:19.40,Default,,0,0,0,,What about the lunch you made?
+Dialogue: 0,0:04:19.56,0:04:21.24,Default,,0,0,0,,I'll take care of it.
+Dialogue: 0,0:04:21.72,0:04:23.92,Default,,0,0,0,,Just... Just let the little,\Nugly man go.
+Dialogue: 0,0:04:24.08,0:04:25.44,Default,,0,0,0,,You mean little, gorgeous
+Dialogue: 0,0:04:25.52,0:04:27.20,Default,,0,0,0,,candy man. Don't you, babe?
+Dialogue: 0,0:04:28.80,0:04:30.84,Default,,0,0,0,,A valiant effort, my young wastrel.
+Dialogue: 0,0:04:30.96,0:04:32.32,Default,,0,0,0,,But I'm afraid it's time I got
+Dialogue: 0,0:04:32.40,0:04:33.76,Default,,0,0,0,,these tasty lunches\Nto the old people
+Dialogue: 0,0:04:33.84,0:04:35.52,Default,,0,0,0,,that so richly deserve them.
+Dialogue: 0,0:04:35.64,0:04:37.36,Default,,0,0,0,,Perhaps we shall have lunch\Ntogether again
+Dialogue: 0,0:04:37.44,0:04:39.80,Default,,0,0,0,,one day... Yours, that is.
+Dialogue: 0,0:04:46.12,0:04:49.40,Default,,0,0,0,,Nice gal pal you got there, Nigey!
+Dialogue: 0,0:04:51.84,0:04:53.92,Default,,0,0,0,,Those tight-wearing freaks\Ndon't know
+Dialogue: 0,0:04:54.00,0:04:55.56,Default,,0,0,0,,who they're messing with!\NI'm gonna...
+Dialogue: 0,0:04:55.68,0:04:57.68,Default,,0,0,0,,You're going to sit down
+Dialogue: 0,0:04:57.76,0:04:59.68,Default,,0,0,0,,and stop worrying about those guys.
+Dialogue: 0,0:04:59.76,0:05:02.32,Default,,0,0,0,,I'll go get our lunch back.
+Dialogue: 0,0:05:02.40,0:05:03.20,Default,,0,0,0,,What?
+Dialogue: 0,0:05:03.32,0:05:06.28,Default,,0,0,0,,- How are you going to...\N- When I said you're not
+Dialogue: 0,0:05:06.36,0:05:08.16,Default,,0,0,0,,working during lunch, I meant
+Dialogue: 0,0:05:08.24,0:05:10.08,Default,,0,0,0,,you're not working during lunch!
+Dialogue: 0,0:05:10.16,0:05:11.88,Default,,0,0,0,,So, sit down
+Dialogue: 0,0:05:11.96,0:05:13.68,Default,,0,0,0,,and don't move until\NI come back with
+Dialogue: 0,0:05:13.76,0:05:17.08,Default,,0,0,0,,our special romantic lunch\Nthat I made just for us!!
+Dialogue: 0,0:05:17.20,0:05:18.64,Default,,0,0,0,,Whoa!
+Dialogue: 0,0:05:19.56,0:05:21.00,Default,,0,0,0,,- But...\N- Romance!
+Dialogue: 0,0:05:34.08,0:05:35.08,Default,,0,0,0,,Kids Next Door.
+Dialogue: 0,0:05:35.16,0:05:36.16,Default,,0,0,0,,L.O.C.K.A.H.S.O.C.K.A.H.
+Dialogue: 0,0:05:36.24,0:05:37.76,Default,,0,0,0,,Locker-operated, cybernetic,
+Dialogue: 0,0:05:37.84,0:05:38.84,Default,,0,0,0,,clanky armor has stinky,
+Dialogue: 0,0:05:38.96,0:05:40.08,Default,,0,0,0,,old clothes-cannon arms.
+Dialogue: 0,0:05:40.16,0:05:40.96,Default,,0,0,0,,Hurrah.
+Dialogue: 0,0:05:42.64,0:05:46.36,Default,,0,0,0,,Looks like I'm going out to lunch.
+Dialogue: 0,0:06:03.32,0:06:04.96,Default,,0,0,0,,Well sung, my hungry men.
+Dialogue: 0,0:06:05.12,0:06:07.04,Default,,0,0,0,,Friar Buck, more double battered
+Dialogue: 0,0:06:07.12,0:06:08.40,Default,,0,0,0,,onion rings for everyone!
+Dialogue: 0,0:06:08.48,0:06:10.20,Default,,0,0,0,,Hey, Mr. Crazy Tight,
+Dialogue: 0,0:06:10.28,0:06:13.12,Default,,0,0,0,,I don't want onion rings. I want--
+Dialogue: 0,0:06:18.56,0:06:20.40,Default,,0,0,0,,Beware, ancient lady!
+Dialogue: 0,0:06:20.48,0:06:22.64,Default,,0,0,0,,Hungry men, attack!
+Dialogue: 0,0:06:25.00,0:06:28.44,Default,,0,0,0,,Super-action locker, go!
+Dialogue: 0,0:06:29.48,0:06:31.88,Default,,0,0,0,,Hey, Numbuh 1!\NWhat are you still doing here?
+Dialogue: 0,0:06:32.04,0:06:32.80,Default,,0,0,0,,School's over.
+Dialogue: 0,0:06:32.88,0:06:34.40,Default,,0,0,0,,Yeah, let's go back\Nto the tree house
+Dialogue: 0,0:06:34.48,0:06:35.72,Default,,0,0,0,,and plan some missions.
+Dialogue: 0,0:06:36.00,0:06:38.44,Default,,0,0,0,,Ah, no, I just think I'll,
+Dialogue: 0,0:06:38.52,0:06:41.12,Default,,0,0,0,,um, hang out here\Nfor a while or something.
+Dialogue: 0,0:06:41.20,0:06:42.12,Default,,0,0,0,,He-he-he.
+Dialogue: 0,0:06:42.20,0:06:43.32,Default,,0,0,0,,- Whatever.\N- Suit yourself.
+Dialogue: 0,0:06:55.64,0:06:58.24,Default,,0,0,0,,Super-stinky gym-shorts\Ncannon blast!
+Dialogue: 0,0:06:58.44,0:06:59.64,Default,,0,0,0,,Away!
+Dialogue: 0,0:07:10.12,0:07:14.12,Default,,0,0,0,,Today's lunch special is brat\Nwith a side of ouch.
+Dialogue: 0,0:07:14.20,0:07:17.36,Default,,0,0,0,,Give me back my lunch!
+Dialogue: 0,0:07:23.32,0:07:25.36,Default,,0,0,0,,Lunchtime's over for you.
+Dialogue: 0,0:07:28.60,0:07:29.44,Default,,0,0,0,,Oh, rubbish.
+Dialogue: 0,0:07:29.56,0:07:32.48,Default,,0,0,0,,This lunch is on you!
+Dialogue: 0,0:07:39.68,0:07:41.96,Default,,0,0,0,,Just try stealing lunch
+Dialogue: 0,0:07:42.04,0:07:44.48,Default,,0,0,0,,from my school again,\Nand you'll be eating
+Dialogue: 0,0:07:44.56,0:07:46.20,Default,,0,0,0,,more than gym shorts.
+Dialogue: 0,0:07:46.28,0:07:48.08,Default,,0,0,0,,Now, hand over my lunch!
+Dialogue: 0,0:07:48.56,0:07:49.56,Default,,0,0,0,,You...
+Dialogue: 0,0:07:49.92,0:07:50.80,Default,,0,0,0,,Animal!
+Dialogue: 0,0:07:51.16,0:07:52.60,Default,,0,0,0,,Are so you cruel
+Dialogue: 0,0:07:52.84,0:07:55.04,Default,,0,0,0,,that you would deny food\Nto the mouths of the poor,
+Dialogue: 0,0:07:55.12,0:07:57.32,Default,,0,0,0,,toothless, and starving\Nsenior citizens
+Dialogue: 0,0:07:57.40,0:07:59.76,Default,,0,0,0,,of the Sure Would Retirement Home?
+Dialogue: 0,0:07:59.84,0:08:01.96,Default,,0,0,0,,I mean, look at them!
+Dialogue: 0,0:08:03.20,0:08:05.28,Default,,0,0,0,,What did he say about bunions?
+Dialogue: 0,0:08:06.32,0:08:09.60,Default,,0,0,0,,You kids are so selfish!
+Dialogue: 0,0:08:09.72,0:08:12.20,Default,,0,0,0,,You cannot even bring yourselves
+Dialogue: 0,0:08:12.28,0:08:14.76,Default,,0,0,0,,to part with but a small morsel
+Dialogue: 0,0:08:14.84,0:08:17.40,Default,,0,0,0,,of your luncheon so someone older,
+Dialogue: 0,0:08:17.52,0:08:21.16,Default,,0,0,0,,scalier, and wrinklier can put food\Nin their mouths!
+Dialogue: 0,0:08:21.24,0:08:22.04,Default,,0,0,0,,I...
+Dialogue: 0,0:08:22.12,0:08:24.40,Default,,0,0,0,,I never looked at it that way.
+Dialogue: 0,0:08:24.48,0:08:27.72,Default,,0,0,0,,I didn't know they were so hungry!
+Dialogue: 0,0:08:27.80,0:08:30.40,Default,,0,0,0,,No, enough already!
+Dialogue: 0,0:08:30.52,0:08:33.80,Default,,0,0,0,,Maurice, Shelton, Agetize!
+Dialogue: 0,0:08:34.76,0:08:36.24,Default,,0,0,0,,Anciatron!
+Dialogue: 0,0:08:37.60,0:08:39.80,Default,,0,0,0,,Shuffalator!
+Dialogue: 0,0:08:41.88,0:08:43.28,Default,,0,0,0,,War machine!
+Dialogue: 0,0:08:45.48,0:08:49.80,Default,,0,0,0,,We are Senior Citizen!
+Dialogue: 0,0:08:50.08,0:08:53.96,Default,,0,0,0,,This ends now,\Nyou crazy "meshuggeneh!"
+Dialogue: 0,0:08:54.08,0:08:55.08,Default,,0,0,0,,No, wait!
+Dialogue: 0,0:08:55.16,0:08:56.88,Default,,0,0,0,,I don't want to fight you!
+Dialogue: 0,0:08:56.96,0:08:58.08,Default,,0,0,0,,Keep my lunch!
+Dialogue: 0,0:08:58.16,0:08:59.64,Default,,0,0,0,,Keep all our lunches!
+Dialogue: 0,0:09:00.56,0:09:02.00,Default,,0,0,0,,Yeah, great.\NNow, if you'll just--
+Dialogue: 0,0:09:02.08,0:09:04.20,Default,,0,0,0,,We didn't know you were so
+Dialogue: 0,0:09:04.32,0:09:06.92,Default,,0,0,0,,hu-u-u-ngry!
+Dialogue: 0,0:09:07.28,0:09:08.20,Default,,0,0,0,,Yeesh, thank you.
+Dialogue: 0,0:09:08.32,0:09:09.48,Default,,0,0,0,,That's very nice, but...
+Dialogue: 0,0:09:09.56,0:09:12.44,Default,,0,0,0,,I don't want you\Nold people to starve!
+Dialogue: 0,0:09:12.52,0:09:15.44,Default,,0,0,0,,Would you just take your lunch\Nand get out of here
+Dialogue: 0,0:09:15.52,0:09:17.20,Default,,0,0,0,,already? So that we can beat the
+Dialogue: 0,0:09:17.28,0:09:18.76,Default,,0,0,0,,stuffing out of the guy\Nwearing the tights?
+Dialogue: 0,0:09:18.84,0:09:20.08,Default,,0,0,0,,Thank you very much. Move.
+Dialogue: 0,0:09:21.40,0:09:23.32,Default,,0,0,0,,Y-You don't want my lunch?
+Dialogue: 0,0:09:23.52,0:09:24.64,Default,,0,0,0,,Of course not!
+Dialogue: 0,0:09:24.76,0:09:28.32,Default,,0,0,0,,Every day, this lazy\Ncafeteria worker and his pals
+Dialogue: 0,0:09:28.40,0:09:31.12,Default,,0,0,0,,are supposed to make us\Na good old-person
+Dialogue: 0,0:09:31.20,0:09:32.84,Default,,0,0,0,,lunch, but instead,
+Dialogue: 0,0:09:32.92,0:09:34.80,Default,,0,0,0,,he brings us all this munchkin food,
+Dialogue: 0,0:09:34.88,0:09:37.04,Default,,0,0,0,,with the peanut-butter\Nand jelly sandwiches,
+Dialogue: 0,0:09:37.16,0:09:40.04,Default,,0,0,0,,the salty potato chips.\NFeh and yuck!
+Dialogue: 0,0:09:40.16,0:09:42.56,Default,,0,0,0,,Do you know what peanut butter does\Nto my bridgework?
+Dialogue: 0,0:09:42.84,0:09:44.56,Default,,0,0,0,,Just once we'd like some
+Dialogue: 0,0:09:44.64,0:09:47.40,Default,,0,0,0,,good, old-fashioned\Nliverwurst on rye.
+Dialogue: 0,0:09:47.48,0:09:50.72,Default,,0,0,0,,Or some nice, mushy oatmeal!
+Dialogue: 0,0:09:50.80,0:09:52.80,Default,,0,0,0,,Yay!
+Dialogue: 0,0:09:53.24,0:09:56.68,Default,,0,0,0,,But he just brings us\Nall this fatty kid stuff.
+Dialogue: 0,0:09:56.76,0:09:59.12,Default,,0,0,0,,I haven't been able\Nto go to the bathroom
+Dialogue: 0,0:09:59.20,0:10:00.20,Default,,0,0,0,,in weeks.
+Dialogue: 0,0:10:00.28,0:10:01.64,Default,,0,0,0,,No need to thank me.
+Dialogue: 0,0:10:01.72,0:10:02.80,Default,,0,0,0,,Rejoice!
+Dialogue: 0,0:10:02.88,0:10:04.56,Default,,0,0,0,,For tomorrow, we shall rob
+Dialogue: 0,0:10:04.64,0:10:06.36,Default,,0,0,0,,Gallagher Elementary\Nof their Wednesday
+Dialogue: 0,0:10:06.44,0:10:08.28,Default,,0,0,0,,spicy cajun pizza burgers
+Dialogue: 0,0:10:08.36,0:10:11.52,Default,,0,0,0,,with fatty-dipped chile fries,\Nfor I am...
+Dialogue: 0,0:10:12.76,0:10:14.92,Default,,0,0,0,,You might want to get out\Nof here, sweetie.
+Dialogue: 0,0:10:15.00,0:10:16.84,Default,,0,0,0,,Things are about to get messier
+Dialogue: 0,0:10:16.92,0:10:18.84,Default,,0,0,0,,than Maurice's bedpan around here.
+Dialogue: 0,0:10:19.28,0:10:22.04,Default,,0,0,0,,Shut up already, Mr. Tights!
+Dialogue: 0,0:10:28.64,0:10:30.76,Default,,0,0,0,,Well, I guess a late lunch
+Dialogue: 0,0:10:30.84,0:10:33.52,Default,,0,0,0,,is better than no lunch, huh, Nigey?
+Dialogue: 0,0:10:33.84,0:10:35.52,Default,,0,0,0,,Well, yeah. I'm starving.
+Dialogue: 0,0:10:35.76,0:10:40.76,Default,,0,0,0,,Then you're going to love\Nthe lunch I made for us.
+Dialogue: 0,0:10:40.88,0:10:42.52,Default,,0,0,0,,Here!
+Dialogue: 0,0:10:44.04,0:10:45.20,Default,,0,0,0,,That's it?
+Dialogue: 0,0:10:45.28,0:10:48.16,Default,,0,0,0,,One lousy piece of celery?
+Dialogue: 0,0:10:48.24,0:10:49.96,Default,,0,0,0,,I didn't want to say anything
+Dialogue: 0,0:10:50.04,0:10:51.40,Default,,0,0,0,,in front of all those people, Nigel.
+Dialogue: 0,0:10:51.48,0:10:54.36,Default,,0,0,0,,But you've really let yourself\Ngo lately. I mean, look at you.
+Dialogue: 0,0:10:54.44,0:10:56.44,Default,,0,0,0,,All that ice cream isn't making\Nthat butt any smaller,
+Dialogue: 0,0:10:56.52,0:10:58.84,Default,,0,0,0,,you know? And is that neck fat\Nyou've got going on there?
+Dialogue: 0,0:10:58.96,0:11:01.56,Default,,0,0,0,,What's that? Not attractive.
+Dialogue: 0,0:11:01.64,0:11:03.76,Default,,0,0,0,,Honestly, you are\Nabsolutely hopeless.
+Dialogue: 0,0:11:03.84,0:11:05.56,Default,,0,0,0,,Now me, on the other hand...
+Dialogue: 0,0:11:23.24,0:11:24.88,Default,,0,0,0,,We've run out!
+Dialogue: 0,0:11:24.96,0:11:26.88,Default,,0,0,0,,But that was the last one.
+Dialogue: 0,0:11:27.20,0:11:29.52,Default,,0,0,0,,No!!
+Dialogue: 0,0:11:29.72,0:11:31.64,Default,,0,0,0,,This is not happening!
+Dialogue: 0,0:11:31.72,0:11:33.64,Default,,0,0,0,,This is not happening!
+Dialogue: 0,0:11:33.72,0:11:35.12,Default,,0,0,0,,Relax, everybody.
+Dialogue: 0,0:11:35.20,0:11:36.76,Default,,0,0,0,,There's bound to be one out there\Nsomewhere.
+Dialogue: 0,0:11:36.84,0:11:39.32,Default,,0,0,0,,And if there is, we'll find it.
+Dialogue: 0,0:12:29.20,0:12:30.28,Default,,0,0,0,,Report, Numbuh 5.
+Dialogue: 0,0:12:30.36,0:12:32.40,Default,,0,0,0,,Nothing so far, Numbuh 1.
+Dialogue: 0,0:12:32.48,0:12:35.24,Default,,0,0,0,,We lost probe 71,240,
+Dialogue: 0,0:12:35.40,0:12:37.04,Default,,0,0,0,,but that's probably a malfunction.
+Dialogue: 0,0:12:37.36,0:12:41.28,Default,,0,0,0,,No, it is there.
+Dialogue: 0,0:12:41.92,0:12:43.44,Default,,0,0,0,,Come on. How can you tell?
+Dialogue: 0,0:12:43.52,0:12:45.92,Default,,0,0,0,,We sent out\Nforty-teen thousand probes.
+Dialogue: 0,0:12:46.00,0:12:47.68,Default,,0,0,0,,It is there.
+Dialogue: 0,0:12:47.96,0:12:50.08,Default,,0,0,0,,I can taste it.
+Dialogue: 0,0:12:50.76,0:12:52.04,Default,,0,0,0,,Numbuh 1?
+Dialogue: 0,0:12:57.08,0:13:01.32,Default,,0,0,0,,Price check on villainous\Nvitamins in aisle 400.
+Dialogue: 0,0:13:01.44,0:13:02.76,Default,,0,0,0,,Price check on villainous...
+Dialogue: 0,0:13:02.88,0:13:04.16,Default,,0,0,0,,Hmm.
+Dialogue: 0,0:13:04.84,0:13:07.12,Default,,0,0,0,,They call that 4-ply?
+Dialogue: 0,0:13:07.48,0:13:11.00,Default,,0,0,0,,Vial spill in aisle 142.
+Dialogue: 0,0:13:13.16,0:13:15.56,Default,,0,0,0,,Ooh, tartar control and fluoride!
+Dialogue: 0,0:13:17.68,0:13:18.56,Default,,0,0,0,,Let's see.
+Dialogue: 0,0:13:18.64,0:13:20.56,Default,,0,0,0,,I could use some more vitriol.
+Dialogue: 0,0:13:20.64,0:13:22.04,Default,,0,0,0,,Oh, and I've got those coupons
+Dialogue: 0,0:13:22.16,0:13:23.96,Default,,0,0,0,,for new dish-washing gloves.
+Dialogue: 0,0:13:24.24,0:13:26.68,Default,,0,0,0,,My dishpan hands are killing me.
+Dialogue: 0,0:13:26.80,0:13:27.68,Default,,0,0,0,,What's this?
+Dialogue: 0,0:13:28.36,0:13:31.40,Default,,0,0,0,,Well, if it isn't my lucky day.
+Dialogue: 0,0:13:31.84,0:13:34.52,Default,,0,0,0,,I found the last box of rainbow
+Dialogue: 0,0:13:34.60,0:13:36.88,Default,,0,0,0,,munchies, and it's all--
+Dialogue: 0,0:13:36.96,0:13:37.84,Default,,0,0,0,,Wait!
+Dialogue: 0,0:13:38.08,0:13:40.52,Default,,0,0,0,,Did you say rainbow munchies?
+Dialogue: 0,0:13:40.80,0:13:43.48,Default,,0,0,0,,Yes, as a matter of fact, I did!
+Dialogue: 0,0:13:43.80,0:13:45.04,Default,,0,0,0,,Whoo-ha-ha!
+Dialogue: 0,0:13:45.24,0:13:47.52,Default,,0,0,0,,I love rainbow munchies!
+Dialogue: 0,0:13:47.60,0:13:48.80,Default,,0,0,0,,Ooh, can I have some?
+Dialogue: 0,0:13:48.88,0:13:49.72,Default,,0,0,0,,Hmm? Well? Huh?
+Dialogue: 0,0:13:49.80,0:13:52.56,Default,,0,0,0,,- Can I, huh? Please?\N- Sure.
+Dialogue: 0,0:13:52.64,0:13:54.92,Default,,0,0,0,,If you can find a box of your own!
+Dialogue: 0,0:13:55.68,0:13:56.76,Default,,0,0,0,,Rraahh!
+Dialogue: 0,0:13:57.64,0:14:01.00,Default,,0,0,0,,Hey, this market is for\Nvill
+Dialogue: 0,0:14:01.08,0:14:02.60,Default,,0,0,0,,We won't be long.
+Dialogue: 0,0:14:02.68,0:14:05.60,Default,,0,0,0,,We just dropped in\Nto get our breakfast.
+Dialogue: 0,0:14:06.80,0:14:09.08,Default,,0,0,0,,Ooh!
+Dialogue: 0,0:14:10.08,0:14:11.24,Default,,0,0,0,,Hey!
+Dialogue: 0,0:14:16.00,0:14:20.04,Default,,0,0,0,,- Hey! What the...\N- The cereal!
+Dialogue: 0,0:14:21.60,0:14:23.80,Default,,0,0,0,,Quick, Numbuh 3, secure the goods!
+Dialogue: 0,0:14:23.88,0:14:26.32,Default,,0,0,0,,Okeydokey, artichokey!
+Dialogue: 0,0:14:30.96,0:14:31.88,Default,,0,0,0,,I've got the box!
+Dialogue: 0,0:14:31.96,0:14:32.92,Default,,0,0,0,,I've got the box!
+Dialogue: 0,0:14:33.00,0:14:34.96,Default,,0,0,0,,I've got the... Ahh!
+Dialogue: 0,0:14:35.80,0:14:37.56,Default,,0,0,0,,Huh?\NGarlic?
+Dialogue: 0,0:14:40.08,0:14:42.52,Default,,0,0,0,,Numbuh 5's got the box now, baby!
+Dialogue: 0,0:14:42.60,0:14:44.40,Default,,0,0,0,,Two scoops of cereal to the man
+Dialogue: 0,0:14:44.48,0:14:45.88,Default,,0,0,0,,who brings me that box.
+Dialogue: 0,0:14:46.16,0:14:47.76,Default,,0,0,0,,Rraahhh!
+Dialogue: 0,0:14:47.92,0:14:49.44,Default,,0,0,0,,Those guys aren't here\Nfor a price check.
+Dialogue: 0,0:14:49.52,0:14:50.76,Default,,0,0,0,,Numbuh 2?
+Dialogue: 0,0:14:56.80,0:14:58.76,Default,,0,0,0,,Yee!
+Dialogue: 0,0:14:59.28,0:15:00.28,Default,,0,0,0,,Kids Next Door.
+Dialogue: 0,0:15:00.36,0:15:01.16,Default,,0,0,0,,S.H.O.P.P.I.N.G.D.A.R.T.
+Dialogue: 0,0:15:01.24,0:15:02.24,Default,,0,0,0,,Super-homey-operated,
+Dialogue: 0,0:15:02.32,0:15:03.52,Default,,0,0,0,,piston-powered interceptor
+Dialogue: 0,0:15:03.60,0:15:04.80,Default,,0,0,0,,naturally goes down aisles
+Dialogue: 0,0:15:04.88,0:15:05.76,Default,,0,0,0,,really turbonically.
+Dialogue: 0,0:15:07.40,0:15:09.00,Default,,0,0,0,,Yee-hah!
+Dialogue: 0,0:15:09.08,0:15:11.08,Default,,0,0,0,,Let's go!
+Dialogue: 0,0:15:12.80,0:15:13.80,Default,,0,0,0,,There she is!
+Dialogue: 0,0:15:13.88,0:15:15.12,Default,,0,0,0,,Get that cereal!
+Dialogue: 0,0:15:29.68,0:15:31.28,Default,,0,0,0,,Mmm!
+Dialogue: 0,0:15:31.36,0:15:34.00,Default,,0,0,0,,You taste like rum raisin!
+Dialogue: 0,0:15:36.12,0:15:38.16,Default,,0,0,0,,That ought to cool them off!
+Dialogue: 0,0:15:38.24,0:15:39.28,Default,,0,0,0,,Oh!
+Dialogue: 0,0:15:39.36,0:15:42.16,Default,,0,0,0,,Just shut up and steer this thing,\Nwould you?
+Dialogue: 0,0:15:42.24,0:15:44.88,Default,,0,0,0,,Oh, that is cold, Numbuh 5.
+Dialogue: 0,0:15:45.44,0:15:46.16,Default,,0,0,0,,Get it?
+Dialogue: 0,0:15:46.24,0:15:48.16,Default,,0,0,0,,I said "cold," and we just--
+Dialogue: 0,0:15:49.40,0:15:52.28,Default,,0,0,0,,No sense of hum-- Aaahhhh!
+Dialogue: 0,0:15:58.88,0:15:59.92,Default,,0,0,0,,Thank you!
+Dialogue: 0,0:16:04.80,0:16:06.84,Default,,0,0,0,,Incoming sugar sacks!
+Dialogue: 0,0:16:07.32,0:16:08.44,Default,,0,0,0,,Everybody down.
+Dialogue: 0,0:16:09.16,0:16:10.16,Default,,0,0,0,,I love these!
+Dialogue: 0,0:16:11.80,0:16:13.08,Default,,0,0,0,,Boston baked beans... Ugh!
+Dialogue: 0,0:16:13.52,0:16:15.24,Default,,0,0,0,,And Numbuh 4 likes these!
+Dialogue: 0,0:16:15.80,0:16:17.64,Default,,0,0,0,,8 dollars for a box of cookies?
+Dialogue: 0,0:16:17.72,0:16:20.28,Default,,0,0,0,,- What are you...\N- He said get down!
+Dialogue: 0,0:16:23.24,0:16:24.64,Default,,0,0,0,,Who's firing on us?
+Dialogue: 0,0:16:25.84,0:16:27.36,Default,,0,0,0,,I can't see.
+Dialogue: 0,0:16:27.44,0:16:28.80,Default,,0,0,0,,I know who it is.
+Dialogue: 0,0:16:29.68,0:16:31.48,Default,,0,0,0,,Stickybun.
+Dialogue: 0,0:16:32.64,0:16:34.80,Default,,0,0,0,,Where do you think you're going?
+Dialogue: 0,0:16:38.64,0:16:40.84,Default,,0,0,0,,Running speed!
+Dialogue: 0,0:16:47.04,0:16:48.24,Default,,0,0,0,,Hang on, guys.
+Dialogue: 0,0:16:49.56,0:16:50.60,Default,,0,0,0,,Oh, no, you don't!
+Dialogue: 0,0:16:51.08,0:16:52.56,Default,,0,0,0,,Give it up, mateys,
+Dialogue: 0,0:16:53.20,0:16:56.64,Default,,0,0,0,,or I'll squish you like a gumdrop\Nin me back pocket!
+Dialogue: 0,0:16:56.88,0:16:58.60,Default,,0,0,0,,I don't think so.
+Dialogue: 0,0:17:04.36,0:17:07.08,Default,,0,0,0,,Now, I'll be taking these\Nhere rainbow munchies.
+Dialogue: 0,0:17:08.28,0:17:09.20,Default,,0,0,0,,Whoo!
+Dialogue: 0,0:17:09.56,0:17:12.04,Default,,0,0,0,,There's a prize in the box, too!
+Dialogue: 0,0:17:12.12,0:17:13.52,Default,,0,0,0,,Ya ha ha ha ha!
+Dialogue: 0,0:17:14.84,0:17:17.44,Default,,0,0,0,,Oh, no, you don't, stickybun!
+Dialogue: 0,0:17:17.52,0:17:18.60,Default,,0,0,0,,Dead meat.
+Dialogue: 0,0:17:18.72,0:17:21.32,Default,,0,0,0,,Come on, Numbuh 2,\NI know the situation
+Dialogue: 0,0:17:21.44,0:17:22.40,Default,,0,0,0,,is bad, but--
+Dialogue: 0,0:17:22.48,0:17:25.12,Default,,0,0,0,,No, dead meat!
+Dialogue: 0,0:17:25.76,0:17:27.44,Default,,0,0,0,,Abandon ship!
+Dialogue: 0,0:17:35.60,0:17:36.40,Default,,0,0,0,,Got him.
+Dialogue: 0,0:17:37.44,0:17:38.68,Default,,0,0,0,,I got you.
+Dialogue: 0,0:17:40.04,0:17:40.92,Default,,0,0,0,,I get...
+Dialogue: 0,0:17:42.04,0:17:44.32,Default,,0,0,0,,Well done, me stumpy mateys.
+Dialogue: 0,0:17:44.44,0:17:48.28,Default,,0,0,0,,Now, the rainbow munchies\Nbe all ours!
+Dialogue: 0,0:17:50.96,0:17:54.24,Default,,0,0,0,,Very good, my pretty.
+Dialogue: 0,0:17:56.00,0:17:58.60,Default,,0,0,0,,It's the most important meal\Nof the day--
+Dialogue: 0,0:18:01.16,0:18:03.36,Default,,0,0,0,,Sugar and cereal...
+Dialogue: 0,0:18:03.44,0:18:06.08,Default,,0,0,0,,A combination only an adult could--
+Dialogue: 0,0:18:07.80,0:18:08.60,Default,,0,0,0,,Love?
+Dialogue: 0,0:18:11.16,0:18:12.72,Default,,0,0,0,,As I was saying...
+Dialogue: 0,0:18:13.24,0:18:14.84,Default,,0,0,0,,Okay, stickybun.
+Dialogue: 0,0:18:15.36,0:18:17.80,Default,,0,0,0,,Oooh, baby!
+Dialogue: 0,0:18:18.12,0:18:19.32,Default,,0,0,0,,Give me that cereal.
+Dialogue: 0,0:18:19.60,0:18:21.04,Default,,0,0,0,,Stupid lass,
+Dialogue: 0,0:18:21.12,0:18:23.68,Default,,0,0,0,,do you really think\Nyour flimsy bread can do battle
+Dialogue: 0,0:18:23.80,0:18:26.08,Default,,0,0,0,,with my sword of solid peppermint?
+Dialogue: 0,0:18:26.40,0:18:27.56,Default,,0,0,0,,Hmm. Good point.
+Dialogue: 0,0:18:27.68,0:18:29.52,Default,,0,0,0,,Then let's try this.
+Dialogue: 0,0:18:37.84,0:18:40.08,Default,,0,0,0,,So, with the others defeated,
+Dialogue: 0,0:18:40.16,0:18:44.12,Default,,0,0,0,,destiny once again beckons me
+Dialogue: 0,0:18:44.20,0:18:47.44,Default,,0,0,0,,to face and destroy\Nthe Kids Next Door!
+Dialogue: 0,0:18:47.68,0:18:49.84,Default,,0,0,0,,And face them I will!
+Dialogue: 0,0:18:49.92,0:18:52.52,Default,,0,0,0,,For I am the toile--
+Dialogue: 0,0:18:54.12,0:18:55.28,Default,,0,0,0,,Come on, guys!
+Dialogue: 0,0:18:55.40,0:18:56.60,Default,,0,0,0,,I got the box.
+Dialogue: 0,0:18:56.68,0:18:58.08,Default,,0,0,0,,Good job.
+Dialogue: 0,0:18:59.04,0:19:00.80,Default,,0,0,0,,To the Express Lane!
+Dialogue: 0,0:19:01.36,0:19:02.68,Default,,0,0,0,,To the Express Lane!
+Dialogue: 0,0:19:02.80,0:19:04.36,Default,,0,0,0,,We're gonna make it!
+Dialogue: 0,0:19:04.44,0:19:05.60,Default,,0,0,0,,We're gonna make it!
+Dialogue: 0,0:19:05.68,0:19:07.20,Default,,0,0,0,,We're gonna-- Aah!
+Dialogue: 0,0:19:07.28,0:19:09.20,Default,,0,0,0,,You didn't think a half-priced
+Dialogue: 0,0:19:09.28,0:19:11.00,Default,,0,0,0,,barbecue grill could stop me,
+Dialogue: 0,0:19:11.08,0:19:12.72,Default,,0,0,0,,did you?
+Dialogue: 0,0:19:19.28,0:19:22.88,Default,,0,0,0,,Now... Give me that-- What the--
+Dialogue: 0,0:19:26.24,0:19:27.32,Default,,0,0,0,,What the--
+Dialogue: 0,0:19:29.16,0:19:31.80,Default,,0,0,0,,Well, I hate the smell of burnt
+Dialogue: 0,0:19:31.88,0:19:34.40,Default,,0,0,0,,popcorn, but in this case--
+Dialogue: 0,0:19:35.08,0:19:37.88,Default,,0,0,0,,Now, give me that box of cereal!
+Dialogue: 0,0:19:38.12,0:19:39.92,Default,,0,0,0,,But I don't have it.
+Dialogue: 0,0:19:40.00,0:19:42.76,Default,,0,0,0,,Then who does?
+Dialogue: 0,0:19:44.92,0:19:46.68,Default,,0,0,0,,That'll be $6.95, sir.
+Dialogue: 0,0:19:47.08,0:19:48.56,Default,,0,0,0,,Oh, say, would you like to join
+Dialogue: 0,0:19:48.64,0:19:50.20,Default,,0,0,0,,our preferred villains' club today,
+Dialogue: 0,0:19:50.28,0:19:51.88,Default,,0,0,0,,where you can save up to 15%
+Dialogue: 0,0:19:52.00,0:19:53.68,Default,,0,0,0,,on every purchase?
+Dialogue: 0,0:19:54.08,0:19:55.40,Default,,0,0,0,,Preferred villains' club...
+Dialogue: 0,0:19:55.48,0:19:58.40,Default,,0,0,0,,Where crime really does pay.
+Dialogue: 0,0:19:59.44,0:20:01.56,Default,,0,0,0,,Hmm... I'm intrigued.
+Dialogue: 0,0:20:01.64,0:20:04.12,Default,,0,0,0,,Can you explain to me\Nthe benefits of membership?
+Dialogue: 0,0:20:04.24,0:20:05.60,Default,,0,0,0,,Knightbrace!
+Dialogue: 0,0:20:06.32,0:20:08.48,Default,,0,0,0,,You're gonna share\Nthose rainbow munchies
+Dialogue: 0,0:20:08.56,0:20:10.56,Default,,0,0,0,,with me, aren't you?
+Dialogue: 0,0:20:12.84,0:20:15.16,Default,,0,0,0,,Do you know what this stuff does
+Dialogue: 0,0:20:15.24,0:20:16.96,Default,,0,0,0,,to your teeth and gums?
+Dialogue: 0,0:20:17.04,0:20:20.08,Default,,0,0,0,,I'm not going to eat them.
+Dialogue: 0,0:20:20.16,0:20:22.84,Default,,0,0,0,,I'm going to destroy them!
+Dialogue: 0,0:20:25.48,0:20:26.48,Default,,0,0,0,,What?
+Dialogue: 0,0:20:26.56,0:20:27.52,Default,,0,0,0,,What?
+Dialogue: 0,0:20:27.60,0:20:28.64,Default,,0,0,0,,What?
+Dialogue: 0,0:20:29.56,0:20:30.68,Default,,0,0,0,,What?
+Dialogue: 0,0:20:31.00,0:20:31.92,Default,,0,0,0,,"Que?"
+Dialogue: 0,0:20:32.00,0:20:32.72,Default,,0,0,0,,What?
+Dialogue: 0,0:20:32.84,0:20:34.52,Default,,0,0,0,,My back!
+Dialogue: 0,0:20:34.64,0:20:35.52,Default,,0,0,0,,What?
+Dialogue: 0,0:20:36.88,0:20:38.96,Default,,0,0,0,,Desperate times\Ncall for desperate measures.
+Dialogue: 0,0:20:39.52,0:20:40.40,Default,,0,0,0,,Truce?
+Dialogue: 0,0:20:40.64,0:20:42.96,Default,,0,0,0,,Until breakfast is finished.
+Dialogue: 0,0:20:43.04,0:20:43.84,Default,,0,0,0,,Agreed.
+Dialogue: 0,0:20:54.68,0:20:56.20,Default,,0,0,0,,Hey, what are you--
+Dialogue: 0,0:21:04.12,0:21:06.60,Default,,0,0,0,,Hey, hey, hey, that's my bowl!
+Dialogue: 0,0:21:06.68,0:21:07.64,Default,,0,0,0,,Cats!
+Dialogue: 0,0:21:07.72,0:21:08.68,Default,,0,0,0,,Delicious.
+Dialogue: 0,0:21:08.76,0:21:10.72,Default,,0,0,0,,Can someone pass the milk?
+Dialogue: 0,0:21:10.92,0:21:12.28,Default,,0,0,0,,I'll get it.
+Dialogue: 0,0:21:13.76,0:21:15.12,Default,,0,0,0,,Here you go.
+Dialogue: 0,0:21:15.20,0:21:19.00,Default,,0,0,0,,And don't forget to brush\Nafter breakfast, okay?
